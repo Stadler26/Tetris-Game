@@ -1,0 +1,27 @@
+.game-button {
+    -fx-background-color: #4285f4;
+    -fx-background-radius: 7px;
+    -fx-border-radius: 7px;
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+    -fx-font-weight: normal;
+    -fx-padding: 8px 16px;
+    -fx-min-height: 33px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.30), 4, 0.15, 0, 2);
+}
+
+.game-button:hover {
+    -fx-background-color: #357ae8;
+}
+
+.game-button:pressed {
+    -fx-background-color: #2f6fd1;
+    -fx-translate-y: 2px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.22), 4, 0.10, 0, 2);
+}
+
+.game-button:focused {
+    -fx-border-color: #174ea6;
+    -fx-border-width: 2px;
+}
